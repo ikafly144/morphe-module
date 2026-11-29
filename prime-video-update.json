@@ -1,6 +1,6 @@
 {
-  "version": "v3.0.481.1947 (patches 1.1.2.mpp)",
-  "versionCode": 25,
-  "zipUrl": "https://github.com/ikafly144/morphe-module/releases/download/25/prime-video-morphe-module-v3.0.481.1947-arm64-v8a.zip",
+  "version": "v3.0.482.2147 (patches 1.2.1.mpp)",
+  "versionCode": 26,
+  "zipUrl": "https://github.com/ikafly144/morphe-module/releases/download/26/prime-video-morphe-module-v3.0.482.2147-arm64-v8a.zip",
   "changelog": "https://raw.githubusercontent.com/ikafly144/morphe-module/update/build.md"
 }
