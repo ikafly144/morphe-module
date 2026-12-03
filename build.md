@@ -1,12 +1,13 @@
-Duolingo: 6.104.5  
+AdGuard: 4.16.1  
 
 Built with [morphe-desktop](https://github.com/MorpheApp/morphe-desktop) & community Morphe patch sources
   
-Patches: hxreborn/morphe-patches/patches-1.95.0.mpp  
-[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.95.0)
+Patches: ginDoki19/GinArena-patch/patches-2.17.0.mpp  
+[Changelog](https://github.com/ginDoki19/GinArena-patch/releases/tag/v2.17.0)
 
-CLI: MorpheApp/morphe-desktop/morphe-desktop-2.5.0-all.jar    
+CLI: MorpheApp/morphe-desktop/morphe-desktop-2.6.3-all.jar  
+Patches: hxreborn/morphe-patches/patches-1.96.0.mpp  
+[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.96.0)  
 
 Skipped:  
-Patches: ginDoki19/GinArena-patch/patches-2.16.0.mpp  
-Patches: semicoloncolonel/mobile-morphe-patches/patches-1.2.1.mpp      
+Patches: semicoloncolonel/mobile-morphe-patches/patches-1.2.1.mpp        
