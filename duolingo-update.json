@@ -1,6 +1,6 @@
 {
-  "version": "v6.104.5 (patches 1.101.0.mpp)",
-  "versionCode": 32,
-  "zipUrl": "https://github.com/ikafly144/morphe-module/releases/download/32/duolingo-morphe-module-v6.104.5-arm64-v8a.zip",
+  "version": "v6.104.5 (patches 1.102.0.mpp)",
+  "versionCode": 33,
+  "zipUrl": "https://github.com/ikafly144/morphe-module/releases/download/33/duolingo-morphe-module-v6.104.5-arm64-v8a.zip",
   "changelog": "https://raw.githubusercontent.com/ikafly144/morphe-module/update/build.md"
 }
